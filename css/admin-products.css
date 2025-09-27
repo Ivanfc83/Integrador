@@ -1,0 +1,66 @@
+
+
+.table-main{
+    display: flex;
+    padding: 1rem;
+
+}
+
+.title {
+    padding: 1rem;
+    margin: 1rem;
+}
+
+table {
+      width: 100%;
+      border-collapse: collapse;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+
+th, td {
+      border: 1px solid #ddd;
+      text-align: center;
+      padding: 12px;
+    }
+
+th {
+      background: #333;
+      color: white;
+    }
+
+/* Colorear filas intercaladas */
+tr:nth-child(even) {
+      background: #f2f2f2;
+    }
+
+tr:nth-child(odd) {
+      background: #ffffff;
+    }
+
+img {
+      width: 60px;
+      height: auto;
+      border-radius: 8px;
+    }
+
+.btn {
+      padding: 6px 10px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      margin: 2px;
+    }
+
+.edit {
+      background: #4CAF50;
+      color: white;
+    }
+
+.delete {
+      background: #e74c3c;
+      color: white;
+    }
+
+.btn:hover {
+      opacity: 0.8;
+    }

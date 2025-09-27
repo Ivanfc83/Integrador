@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/css/styles.css">
+    <link rel="stylesheet" href="/css/admin-products.css">
+    
+    <title>Sportify</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    
+    <header>
+
+        <nav class="navbar navbar-expand-lg">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#">Sportify</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="#">Principal</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Registro</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Acerca de Nosotros</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Admin Productos</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                                aria-expanded="false">
+                                Productos
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="#">Fútbol</a></li>
+                                <li><a class="dropdown-item" href="#">Basquet</a></li>
+                                <li><a class="dropdown-item" href="#">Tenis</a></li>
+                                <li><a class="dropdown-item" href="#">Natación</a></li>
+                            </ul>
+                        </li>
+
+                    </ul>
+
+
+                    <div class="user-info">
+                        <div class="cart-icon-container">
+                            <i class="fa-solid fa-cart-shopping f"></i>
+                        </div>
+                        <div class="avatar">
+                            <img src="/assets/images/Avatar.jpg" alt="Logo-Avatar">
+                        </div>
+
+
+                    </div>
+                </div>
+            </div>
+        </nav>
+
+    </header>
+
+    <h2 class="title">ADMINISTRADOR DE PRODUCTOS</h2>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Imagen</th>
+                <th>Nombre</th>
+                <th>Descripción</th>
+                <th>Precio</th>
+                <th>Acciones</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><img src="https://via.placeholder.com/60" alt="Zapatillas"></td>
+                <td>Zapatillas</td>
+                <td>1</td>
+                <td>$50</td>
+                <td>
+                    <button class="btn edit"><i class="fa-solid fa-pen"></i></button>
+                    <button class="btn delete"><i class="fa-solid fa-trash"></i></button>
+                </td>
+            </tr>
+            <tr>
+                <td><img src="https://via.placeholder.com/60" alt="Remera"></td>
+                <td>Remera</td>
+                <td>2</td>
+                <td>$20</td>
+                <td>
+                    <button class="btn edit"><i class="fa-solid fa-pen"></i></button>
+                    <button class="btn delete"><i class="fa-solid fa-trash"></i></button>
+                </td>
+            </tr>
+            <tr>
+                <td><img src="https://via.placeholder.com/60" alt="Pantalón"></td>
+                <td>Pantalón</td>
+                <td>3</td>
+                <td>$35</td>
+                <td>
+                    <button class="btn edit"><i class="fa-solid fa-pen"></i></button>
+                    <button class="btn delete"><i class="fa-solid fa-trash"></i></button>
+                </td>
+            </tr>
+            <tr>
+                <td><img src="https://via.placeholder.com/60" alt="Campera"></td>
+                <td>Campera</td>
+                <td>4</td>
+                <td>$80</td>
+                <td>
+                    <button class="btn edit"><i class="fa-solid fa-pen"></i></button>
+                    <button class="btn delete"><i class="fa-solid fa-trash"></i></button>
+                </td>
+            </tr>
+            <tr>
+                <td><img src="https://via.placeholder.com/60" alt="Gorra"></td>
+                <td>Gorra</td>
+                <td>5</td>
+                <td>$15</td>
+                <td>
+                    <button class="btn edit"><i class="fa-solid fa-pen"></i></button>
+                    <button class="btn delete"><i class="fa-solid fa-trash"></i></button>
+                </td>
+            </tr>
+            <tr>
+                <td><img src="https://via.placeholder.com/60" alt="Mochila"></td>
+                <td>Mochila</td>
+                <td>6</td>
+                <td>$40</td>
+                <td>
+                    <button class="btn edit"><i class="fa-solid fa-pen"></i></button>
+                    <button class="btn delete"><i class="fa-solid fa-trash"></i></button>
+                </td>
+            </tr>
+            <tr>
+                <td><img src="https://via.placeholder.com/60" alt="Medias"></td>
+                <td>Medias</td>
+                <td>7</td>
+                <td>$10</td>
+                <td>
+                    <button class="btn edit"><i class="fa-solid fa-pen"></i></button>
+                    <button class="btn delete"><i class="fa-solid fa-trash"></i></button>
+                </td>
+            </tr>
+            <tr>
+                <td><img src="https://via.placeholder.com/60" alt="Guantes"></td>
+                <td>Guantes</td>
+                <td>8</td>
+                <td>$25</td>
+                <td>
+                    <button class="btn edit"><i class="fa-solid fa-pen"></i></button>
+                    <button class="btn delete"><i class="fa-solid fa-trash"></i></button>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+
+
+    <!-- =============== FOOTER =============== -->
+    <footer class="main-footer">
+        <section class="footer-social">
+            <ul class="social-list">
+                <li class="social-item"><a href="#"><i class="fa-brands fa-square-facebook"></i>Facebook</a></li>
+                <li class="social-item"><a href="#"><i class="fa-brands fa-square-instagram"></i>Instagram</a></li>
+                <li class="social-item"><a href="#"><i class="fa-brands fa-linkedin"></i>Linkedin</a></li>
+            </ul>
+        </section>
+        <section class="footer-brand b">
+            BRAND LOGO <br>
+            All right reserved 2025
+        </section>
+        <section class="footer-info">
+            Av. Las Baleares 1021, Santa Fe, Argentina <br>
+            Teléfono: +54 342 4568475
+
+        </section>
+
+
+    </footer>
+</body>
+
+</html>
